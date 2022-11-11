@@ -6,12 +6,10 @@
 4. JavaScript
 5. React
 
-### Stakeholders
-***
+### Stakeholders:
 Users and developers.
 
 ### Elicitation Questions
-***
 1. Which platforms will be available in order to create an account?
 2. Shall the app be free?
 3. Shall the app have different user roles?

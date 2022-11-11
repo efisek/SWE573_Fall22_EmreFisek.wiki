@@ -1,11 +1,12 @@
-### Installments:
+### Installments
 1. Java
 2. Spring
 3. PostgreSQL
 4. JavaScript
 5. React
+6. Docker
 
-### Stakeholders:
+### Stakeholders
 Users and developers.
 
 ### Elicitation Questions
@@ -21,7 +22,6 @@ Users and developers.
 
 
 ### Requirements
-***
 1. The application shall have a free option.
 2. The application shall provide custom usage for paid users.
 3. The application shall be in use in commonly used operating systems.

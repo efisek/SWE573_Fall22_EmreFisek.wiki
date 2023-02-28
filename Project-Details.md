@@ -48,4 +48,9 @@ Users and developers.
 24. The application shall allow users to be able to tag, label and make comments on content.
 25. The application shall allow users to browse the whole content. 
 26. The application shall allow other users to contribute to the discussion.
+27. The application shall allow users to be able to edit content.
+28. The application shall allow users to be able to delete content.
+29. The application shall allow users to be able to share content.
+30. The application shall allow users to be able to comment on contents.
+
 

@@ -45,5 +45,7 @@ Users and developers.
 21. The application shall have a filter option to sort the posts in the desired order.
 22. The application shall allow the user to share a post.
 23. The application shall allow the user to create a space.
-24. The application shall allow other users to contribute to the discussion.
+24. The application shall allow users to be able to tag, label and make comments on content.
+25. The application shall allow users to browse the whole content. 
+26. The application shall allow other users to contribute to the discussion.
 
